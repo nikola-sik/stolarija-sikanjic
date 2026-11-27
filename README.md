@@ -157,6 +157,8 @@ Kompletna interaktivna dokumentacija: `http://localhost:8080/api/v1/swagger-ui`
 - [x] **Faza 1** — Setup, config sistem, Home stranica
 - [x] **Faza 2** — Sve podstranice (About, Services, Gallery, Kontakt)
 - [x] **Faza 3** — Backend API + sigurnost + S3 + integracija sa frontom
-- [ ] **Faza 4** — Admin panel u Angular-u (login + galerija + contact upiti)
-- [ ] **Faza 5** — Deployment (Cloudflare Pages + Hetzner VPS + Coolify)
-- [ ] **Faza 6** — AI chatbot integracija
+- [x] **Faza 4** — Admin panel u Angular-u (login + dashboard + galerija + contact upiti)
+- [x] **Faza 5** — Deployment (Cloudflare Workers static assets + Railway backend/Postgres + R2)
+- [x] **Faza 6** — Optimizacija slika (thumbnail-i)
+- [x] **Faza 7** — Admin stranica za postavke kontakt podataka
+- [ ] **Faza 8** — AI chatbot integracija
