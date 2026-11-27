@@ -33,3 +33,7 @@ logs/
 # Lokalni dev fajlovi
 docker-compose.override.yml
 application-local.yml
+
+# Lokalne tajne i Claude Code fajlovi (ne commitati)
+admin.txt
+.claude/
